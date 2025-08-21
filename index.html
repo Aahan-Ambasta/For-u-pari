@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-build="midnight-peaks">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midnight Peaks • For Pari</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Global Landscape (sky + mountains) -->
+    <div id="landscape" aria-hidden="true">
+      <div class="sky">
+        <div class="stars"></div>
+        <div class="moon"></div>
+        <div class="sun"></div>
+        <div class="aurora"></div>
+      </div>
+      <div class="mountains">
+        <div class="ridge r1"></div>
+        <div class="ridge r2"></div>
+        <div class="ridge r3"></div>
+        <div class="ridge r4"></div>
+      </div>
+      <div class="mist"></div>
+    </div>
+
+    <!-- Emoji shower container -->
+    <div id="emoji-shower" aria-hidden="true"></div>
+
+    <!-- App -->
+    <main id="app">
+      <!-- Scene 1: Moonlit intro -->
+      <section class="scene active" id="scene-1" aria-label="Intro">
+        <div class="card glass">
+          <div class="chip">
+            <span>🌙</span>
+            <span>Night Mode Ready</span>
+          </div>
+          <h1>
+            Pari, this night is yours — moonlight, mountains,<br />
+            and a little wild magic.
+          </h1>
+          <p class="subtitle">
+            I brought your worlds together: black panther grace, snow leopard hush,
+            cold coffee calm, and the hush of peaks.
+            Btw, This website is live and infinite it wont stop and it uses system time for different scenes So ur gonna have a day theme if u open this in the day.
+          </p>
+          <div class="cta">
+            <button class="btn primary" id="beginBtn">Tap to begin</button>
+            <div class="mini-icons" aria-hidden="true">🐆 ❄️ ☕️ 🌙 🏔️ 💫 🐾</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 2: Compliments & confessions -->
+      <section class="scene" id="scene-2" aria-label="Compliments">
+        <div class="stack">
+          <div class="card glass tall">
+            <h2>Tiny truths I can’t stop thinking about</h2>
+            <div id="complimentStream" class="stream"></div>
+            <div class="controls">
+              <button class="btn ghost" id="moreBtn">More ✨</button>
+              <button class="btn primary" id="toFinaleBtn">Take me higher ⛰️</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 3: Constellation finale -->
+      <section class="scene" id="scene-3" aria-label="Constellation">
+        <canvas id="constellation" aria-label="Star constellation animation"></canvas>
+        <div class="overlay glass">
+          <h2>Look up — I traced a little constellation for you.</h2>
+          <p class="subtitle">
+            Hold to glow brighter. Release to let the stars breathe.
+          </p>
+          <div class="controls">
+            <button class="btn ghost" id="replayBtn">Replay 🌙</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal footer badge -->
+    <footer id="badge" aria-hidden="true">
+      <span class="dot"></span>
+      <span class="label">Midnight Peaks</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
